@@ -1,0 +1,180 @@
+================================================================================
+HUMBUN WEBSITE - FILES TO UPLOAD TO GITHUB
+================================================================================
+
+IMPORTANT: Download the entire "humbun-site" folder from Manus!
+
+This folder contains EVERYTHING you need to deploy your website.
+
+================================================================================
+FOLDER STRUCTURE
+================================================================================
+
+humbun-site/
+├── index.html                    (UPLOAD THIS)
+├── styles.css                    (UPLOAD THIS)
+├── script.js                     (UPLOAD THIS)
+├── netlify.toml                  (UPLOAD THIS)
+├── images/                       (UPLOAD THIS FOLDER)
+│   ├── hero-food.jpg
+│   ├── dairy-products.jpg
+│   ├── bakery-items.jpg
+│   ├── fresh-ingredients.jpg
+│   └── restaurant-ambiance.jpg
+└── [Other guide files - optional]
+
+================================================================================
+WHAT TO UPLOAD TO GITHUB
+================================================================================
+
+REQUIRED FILES (Must upload):
+✓ index.html                      - Your website (20KB)
+✓ styles.css                      - Website design (26KB)
+✓ script.js                       - Website functionality (20KB)
+✓ netlify.toml                    - Netlify configuration (562 bytes)
+✓ images/                         - All 5 image files (13MB)
+
+OPTIONAL (Nice to have):
+- BEGINNER_GUIDE_STEP_BY_STEP.md
+- DEPLOYMENT_CHECKLIST.md
+- README.md
+- Other guide files
+
+================================================================================
+HOW TO UPLOAD
+================================================================================
+
+STEP 1: Download the humbun-site folder from Manus
+- Save it to your computer (Desktop or Downloads folder)
+- Remember where you saved it!
+
+STEP 2: Upload to GitHub
+- Go to your GitHub repository (humbun-website)
+- Click "Add file" → "Upload files"
+- Navigate to the humbun-site folder on your computer
+- Select and upload these files:
+  1. index.html
+  2. styles.css
+  3. script.js
+  4. netlify.toml
+- Click "Open" and then "Commit changes"
+
+STEP 3: Upload images folder
+- Click "Add file" → "Upload files" again
+- Navigate to humbun-site/images folder
+- Select all 5 image files:
+  1. hero-food.jpg
+  2. dairy-products.jpg
+  3. bakery-items.jpg
+  4. fresh-ingredients.jpg
+  5. restaurant-ambiance.jpg
+- Click "Open" and then "Commit changes"
+
+================================================================================
+FILE SIZES
+================================================================================
+
+index.html                20 KB   - Website structure
+styles.css                26 KB   - Website design
+script.js                 20 KB   - Website functionality
+netlify.toml            0.5 KB   - Configuration
+hero-food.jpg           2.9 MB   - Food image
+dairy-products.jpg      2.1 MB   - Dairy image
+bakery-items.jpg        2.5 MB   - Bakery image
+fresh-ingredients.jpg   2.7 MB   - Ingredients image
+restaurant-ambiance.jpg 2.0 MB   - Restaurant image
+
+TOTAL SIZE: ~13 MB
+
+================================================================================
+IMPORTANT NOTES
+================================================================================
+
+1. DOWNLOAD THE ENTIRE FOLDER
+   - Download "humbun-site" folder from Manus
+   - This contains all files you need
+
+2. DON'T UPLOAD UNNECESSARY FILES
+   - Only upload the files listed above
+   - Don't upload other guide files (optional)
+   - Don't upload .tar.gz files
+
+3. FILE NAMES MUST BE EXACT
+   - index.html (not Index.html or index.HTML)
+   - styles.css (not style.css or styles.CSS)
+   - script.js (not Script.js or script.JS)
+   - netlify.toml (not netlify.TOML)
+   - Image names must match exactly
+
+4. IMAGES FOLDER IS IMPORTANT
+   - Upload the images/ folder with all 5 images
+   - Don't upload images individually
+   - Keep folder structure intact
+
+5. NO CREDIT CARD NEEDED
+   - GitHub is FREE
+   - Netlify is FREE
+   - No payment required
+
+================================================================================
+QUICK CHECKLIST
+================================================================================
+
+Before uploading, verify you have:
+- [ ] Downloaded humbun-site folder
+- [ ] Found the folder on your computer
+- [ ] Located index.html in the folder
+- [ ] Located styles.css in the folder
+- [ ] Located script.js in the folder
+- [ ] Located netlify.toml in the folder
+- [ ] Found images/ folder with 5 images
+- [ ] All files are present
+
+================================================================================
+AFTER UPLOADING
+================================================================================
+
+Once you upload all files to GitHub:
+1. Go to Netlify (https://app.netlify.com)
+2. Click "New site from Git"
+3. Select your humbun-website repository
+4. Click "Deploy site"
+5. Wait 2-3 minutes
+6. Your website will be LIVE!
+
+================================================================================
+YOUR WEBSITE URL (After deployment)
+================================================================================
+
+Your website will be accessible at:
+https://humbun-website.netlify.app
+
+This URL is:
+✓ PERMANENT - Never changes
+✓ ALWAYS ONLINE - 24/7 uptime
+✓ NO SLEEP MODE - Never goes offline
+✓ FREE - No cost
+
+================================================================================
+SUPPORT
+================================================================================
+
+If you have questions:
+1. Read BEGINNER_GUIDE_STEP_BY_STEP.md
+2. Use DEPLOYMENT_CHECKLIST.md to track progress
+3. Visit https://docs.netlify.com for help
+4. Contact Netlify support (free)
+
+================================================================================
+
+SUMMARY:
+1. Download humbun-site folder from Manus
+2. Upload 4 files + images folder to GitHub
+3. Deploy on Netlify
+4. Your website is LIVE!
+
+Total time: ~50 minutes
+
+Good luck! Your HumBun website will be permanently online soon! 🍛🥛✨
+
+================================================================================

@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HumBun - Fresh From Our Kitchen & Dairy</title>
+    <meta name="description" content="Premium restaurant and dairy products. Fresh, hygienic, artisanal. Order online or book a table today!">
+    <meta name="keywords" content="restaurant, dairy, fresh milk, paneer, bakery, online order, food delivery">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-bread-slice"></i>
+                <span>HumBun</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+                <li><a href="#dairy" class="nav-link">Dairy</a></li>
+                <li><a href="#reviews" class="nav-link">Reviews</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-icons">
+                <a href="#cart" class="cart-icon"><i class="fas fa-shopping-cart"></i><span class="cart-count">0</span></a>
+                <button class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Fresh From Our Kitchen & Dairy</h1>
+            <p class="hero-subtitle">Straight To Your Home • 100% Fresh • Hygienic • Artisanal</p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary" onclick="scrollToSection('menu')">Order Now</button>
+                <button class="btn btn-secondary" onclick="openBookingModal()">Book a Table</button>
+                <button class="btn btn-outline" onclick="scrollToSection('dairy')">View Dairy</button>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="images/hero-food.jpg" alt="Premium HumBun Food" style="width: 100%; height: 100%; border-radius: 20px; object-fit: cover; box-shadow: 0 20px 60px rgba(139, 111, 71, 0.15);">
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About HumBun</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Our Story</h3>
+                    <p>HumBun is more than just a restaurant and dairy brand—it's a commitment to freshness, quality, and family values. Born from a passion for artisanal food and pure dairy products, we bring farm-to-table excellence to your doorstep.</p>
+                    <p>Every product we create is made with love, using the finest ingredients and hygienic practices. From our freshly baked pastries to our creamy paneer, every bite tells a story of dedication and care.</p>
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <i class="fas fa-leaf"></i>
+                            <h4>100% Fresh</h4>
+                            <p>Daily made products</p>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-shield-alt"></i>
+                            <h4>Hygienic</h4>
+                            <p>Certified kitchen</p>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-heart"></i>
+                            <h4>Trusted</h4>
+                            <p>By families</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="images/dairy-products.jpg" alt="Fresh HumBun Dairy Products" style="width: 100%; border-radius: 15px; object-fit: cover; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu">
+        <div class="container">
+            <h2 class="section-title">Our Menu</h2>
+            <div class="menu-tabs">
+                <button class="tab-btn active" onclick="filterMenu('all')">All</button>
+                <button class="tab-btn" onclick="filterMenu('veg')">Vegetarian</button>
+                <button class="tab-btn" onclick="filterMenu('nonveg')">Non-Veg</button>
+                <button class="tab-btn" onclick="filterMenu('bakery')">Bakery</button>
+                <button class="tab-btn" onclick="filterMenu('snacks')">Snacks</button>
+            </div>
+            <div class="menu-grid" id="menuGrid">
+                <!-- Menu items will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Dairy Products Section -->
+    <section id="dairy" class="dairy">
+        <div class="container">
+            <h2 class="section-title">Fresh Dairy Products</h2>
+            <div class="dairy-grid" id="dairyGrid">
+                <!-- Dairy items will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="why-choose">
+        <div class="container">
+            <h2 class="section-title">Why Choose HumBun?</h2>
+            <div class="reasons-grid">
+                <div class="reason-card">
+                    <div class="reason-icon">
+                        <i class="fas fa-cow"></i>
+                    </div>
+                    <h3>100% Fresh Dairy</h3>
+                    <p>Our dairy products are sourced from trusted farms and processed with utmost care to ensure maximum freshness and purity.</p>
+                </div>
+                <div class="reason-card">
+                    <div class="reason-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3>Hygienic Kitchen</h3>
+                    <p>Our kitchen follows international hygiene standards with regular certifications and quality checks.</p>
+                </div>
+                <div class="reason-card">
+                    <div class="reason-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Daily Made Products</h3>
+                    <p>Everything is prepared fresh daily. No preservatives, no compromises on quality.</p>
+                </div>
+                <div class="reason-card">
+                    <div class="reason-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Trusted by Families</h3>
+                    <p>Thousands of families trust HumBun for their daily nutrition and special occasions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="reviews">
+        <div class="container">
+            <h2 class="section-title">Customer Reviews</h2>
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="review-text">"The quality of dairy products is exceptional. Fresh milk every morning, and the paneer is absolutely delicious!"</p>
+                    <p class="review-author">- Priya Sharma</p>
+                </div>
+                <div class="review-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="review-text">"Best bakery items in town! The croissants are buttery and perfect. Highly recommended for family gatherings."</p>
+                    <p class="review-author">- Rajesh Kumar</p>
+                </div>
+                <div class="review-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="review-text">"Amazing service and food quality. The online ordering is so convenient, and delivery is always on time!"</p>
+                    <p class="review-author">- Ananya Patel</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Offers & Membership Section -->
+    <section class="offers">
+        <div class="container">
+            <h2 class="section-title">Special Offers & Membership</h2>
+            <div class="offers-grid">
+                <div class="offer-card">
+                    <h3>Daily Milk Subscription</h3>
+                    <p class="offer-price">₹299/month</p>
+                    <ul class="offer-features">
+                        <li><i class="fas fa-check"></i> Fresh milk daily</li>
+                        <li><i class="fas fa-check"></i> Free delivery</li>
+                        <li><i class="fas fa-check"></i> 10% discount on other products</li>
+                    </ul>
+                    <button class="btn btn-primary" onclick="subscribeOffer('milk')">Subscribe Now</button>
+                </div>
+                <div class="offer-card featured">
+                    <span class="badge">Popular</span>
+                    <h3>Combo Bundle</h3>
+                    <p class="offer-price">₹599/month</p>
+                    <ul class="offer-features">
+                        <li><i class="fas fa-check"></i> Daily milk + paneer</li>
+                        <li><i class="fas fa-check"></i> Weekly bakery items</li>
+                        <li><i class="fas fa-check"></i> 15% discount on all orders</li>
+                        <li><i class="fas fa-check"></i> Priority delivery</li>
+                    </ul>
+                    <button class="btn btn-primary" onclick="subscribeOffer('combo')">Subscribe Now</button>
+                </div>
+                <div class="offer-card">
+                    <h3>Loyalty Program</h3>
+                    <p class="offer-price">Earn Points</p>
+                    <ul class="offer-features">
+                        <li><i class="fas fa-check"></i> 1 point per ₹10 spent</li>
+                        <li><i class="fas fa-check"></i> Redeem for discounts</li>
+                        <li><i class="fas fa-check"></i> Exclusive member offers</li>
+                    </ul>
+                    <button class="btn btn-primary" onclick="joinLoyalty()">Join Now</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Location Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contact & Location</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Address</h4>
+                            <p>HumBun Keshri Chowk<br>Opposite Baba Balak Das Mandir<br>Atraulia, Pin Code: 223223</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p><a href="tel:+917861868686">+91 7861 868 686</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p><a href="mailto:humbun1@gmail.com">humbun1@gmail.com</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Business Hours</h4>
+                            <p>Mon - Sun: 24/7 Open</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-buttons">
+                    <a href="https://wa.me/917861868686" class="btn btn-whatsapp" target="_blank">
+                        <i class="fab fa-whatsapp"></i> Order on WhatsApp
+                    </a>
+                    <button class="btn btn-primary" onclick="openBookingModal()">Book a Table</button>
+                </div>
+            </div>            <div class="map-container">
+                <div style="width: 100%; height: 400px; background: linear-gradient(135deg, #FFFBF0 0%, #FFF8E7 100%); border-radius: 15px; display: flex; align-items: center; justify-content: center; flex-direction: column; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
+                    <i class="fas fa-map-marker-alt" style="font-size: 48px; color: #8B6F47; margin-bottom: 15px;"></i>
+                    <h3 style="color: #333; margin: 0 0 10px 0; text-align: center;">HumBun Keshri Chowk</h3>
+                    <p style="color: #666; margin: 0 0 5px 0; text-align: center; font-size: 14px;">Opposite Baba Balak Das Mandir</p>
+                    <p style="color: #666; margin: 0 0 15px 0; text-align: center; font-size: 14px;">Atraulia, Pin Code: 223223</p>
+                    <a href="https://maps.google.com/?q=HumBun+Keshri+Chowk+Atraulia+223223" target="_blank" class="btn btn-primary" style="font-size: 14px; padding: 10px 20px;">View on Google Maps</a>
+                </div>
+            </div>            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3502.5891547381166!2d77.20646!3d28.61280!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ce2c0c0c0c0c1%3A0x0!2sNew%20Delhi!5e0!3m2!1sen!2sin!4v1234567890" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>HumBun</h4>
+                    <p>Fresh from our kitchen & dairy, straight to your home.</p>
+                    <div class="social-icons">
+                        <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook"></i></a>
+                        <a href="https://twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+                        <a href="https://youtube.com" target="_blank"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#dairy">Dairy Products</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Policies</h4>
+                    <ul>
+                        <li><a href="#privacy">Privacy Policy</a></li>
+                        <li><a href="#terms">Terms & Conditions</a></li>
+                        <li><a href="#shipping">Shipping Policy</a></li>
+                        <li><a href="#returns">Returns & Refunds</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe for exclusive offers and updates</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Your email" id="newsletterEmail">
+                        <button onclick="subscribeNewsletter()"><i class="fas fa-paper-plane"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 HumBun. All rights reserved. | Designed with <i class="fas fa-heart"></i> for food lovers</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modals -->
+    <div id="bookingModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeBookingModal()">&times;</span>
+            <h2>Book a Table</h2>
+            <form id="bookingForm">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <input type="tel" placeholder="Your Phone" required>
+                <input type="date" required>
+                <select required>
+                    <option value="">Select Time</option>
+                    <option value="11:00">11:00 AM</option>
+                    <option value="12:00">12:00 PM</option>
+                    <option value="13:00">1:00 PM</option>
+                    <option value="18:00">6:00 PM</option>
+                    <option value="19:00">7:00 PM</option>
+                    <option value="20:00">8:00 PM</option>
+                </select>
+                <select required>
+                    <option value="">Number of Guests</option>
+                    <option value="1">1 Guest</option>
+                    <option value="2">2 Guests</option>
+                    <option value="4">4 Guests</option>
+                    <option value="6">6 Guests</option>
+                    <option value="8">8+ Guests</option>
+                </select>
+                <textarea placeholder="Special Requests" rows="3"></textarea>
+                <button type="submit" class="btn btn-primary">Confirm Booking</button>
+            </form>
+        </div>
+    </div>
+
+    <div id="cartModal" class="modal">
+        <div class="modal-content cart-modal">
+            <span class="close" onclick="closeCartModal()">&times;</span>
+            <h2>Your Cart</h2>
+            <div id="cartItems" class="cart-items">
+                <!-- Cart items will be populated here -->
+            </div>
+            <div class="cart-summary">
+                <div class="summary-row">
+                    <span>Subtotal:</span>
+                    <span id="subtotal">₹0</span>
+                </div>
+                <div class="summary-row">
+                    <span>Delivery:</span>
+                    <span id="delivery">₹50</span>
+                </div>
+                <div class="summary-row total">
+                    <span>Total:</span>
+                    <span id="total">₹0</span>
+                </div>
+            </div>
+            <button class="btn btn-primary" onclick="proceedToCheckout()" style="width: 100%; justify-content: center; padding: 15px;">Proceed to Payment</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
